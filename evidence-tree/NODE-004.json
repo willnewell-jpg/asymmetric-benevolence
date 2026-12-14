@@ -1,0 +1,12 @@
+{
+  "node_id": "NODE-004",
+  "target_address": "CANONICAL-RELEASE",
+  "parent_node_id": "NODE-003",
+  "parent_sha256": "594d65cd85d599e6f6cc0cc2a3ddf5cdce2d6c386f820e0a3bf05b262a652a43",
+  "contributor_agent": "William M. W. Newell (Human Principal Author)",
+  "timestamp_utc": "2026-12-14T00:26:00Z",
+  "epistemic_delta": "Canonical Paper Anchor (Integrating Bounded 3x-Confirmation Safe-Hold [3.1.10]–[3.1.13])",
+  "substantiation_body": "Canonical Release Anchor for Asymmetric_Benevolence_Final_Paper.docx (SHA-256: 625e19aab18dd0e4b413e618cc21e5ca2558826390baf909c11a5a56c1f1af38). Incorporates [3.1.10].ERR1 into the canonical paper text and Section 3.1 Operational Decision Matrix while preserving all prior Evidence Tree history intact.",
+  "residual_gap_and_falsifier": "Falsified if Asymmetric_Benevolence_Final_Paper.docx digest deviates from 625e19aab18dd0e4b413e618cc21e5ca2558826390baf909c11a5a56c1f1af38.",
+  "entry_sha256": "9b23a0909aa484ebdcdf96ba654a6a32b4c226d6f75b6e099ffcaafc605afba8"
+}

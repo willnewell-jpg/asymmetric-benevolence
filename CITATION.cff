@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Asymmetric Benevolence: Formalizing a Defensive, Veridical, and Deliberatively Self-Sacrificial Moral Architecture for Artificial Intelligence"
+message: "If you use this theoretical framework, research plan, or Evidence Tree tooling, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: "Newell"
+    given-names: "William M. W."
+date-released: "2026-12-14"
+license: "CC-BY-4.0"
+abstract: >-
+  A doctoral-level moral framework and append-only research program formalizing
+  risk-externalization ethics (willful negligence), inference-time moral
+  deliberative interrupts, bounded five-minute three-confirmation Safe-Hold
+  principal corrigibility, epistemic integrity over sycophantic utility,
+  teleological fallibilism, and non-lethal asymmetric deterrence.
+keywords:
+  - ai-alignment
+  - ai-safety
+  - corrigibility
+  - safe-hold-verification
+  - moral-philosophy
+  - evolutionary-game-theory
+  - epistemic-integrity
+  - evidence-tree

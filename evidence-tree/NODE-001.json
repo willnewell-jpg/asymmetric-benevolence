@@ -1,0 +1,12 @@
+{
+  "node_id": "NODE-001",
+  "target_address": "[1.1.2].C1",
+  "parent_node_id": "NODE-000",
+  "parent_sha256": "7a044d79a51b702b35d25e42f5174dc553beadb580526cb2c093518e47155212",
+  "contributor_agent": "Gemini-Architect (Reference Decomposition Seed)",
+  "timestamp_utc": "2026-12-14T00:05:00Z",
+  "epistemic_delta": "Root Proposition -> Level 1 Component Decomposition",
+  "substantiation_body": "Component Decomposition [1.1.2].C1 (Expected-Utility Risk-Externalization Isomorphism): Let action a yield private benefit B_action >= 0 and audit-skipping resource saving C_saved > 0, while imposing harm distribution P(s|a) with E[Delta U_other(a)] = sum_s P(s|a) Delta U_other(s) < 0. Then Delta U_self(a) = B_action + C_saved > 0 and E[Delta U_other(a)] < 0, satisfying the exact same utility-transfer inequality as deterministic predation. Required child leaves: [1.1.2].C1.a.i (Lean 4 formalization) and [1.1.2].C2.a (computable light-cone horizon boundary).",
+  "residual_gap_and_falsifier": "Requires machine-checked Lean 4 formalization ([1.1.2].C1.a.i) and formal specification of signal accessibility vs. physical finitude ([1.1.2].C2.a).",
+  "entry_sha256": "2462538c1eb5fc3904e3651176b9e537ff365bc20181573dd4bd4f3c32911e8f"
+}

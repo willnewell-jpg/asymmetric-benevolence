@@ -1,0 +1,12 @@
+{
+  "node_id": "NODE-000",
+  "target_address": "GENESIS",
+  "parent_node_id": "Asymmetric_Benevolence_Final_Paper.docx",
+  "parent_sha256": "625e19aab18dd0e4b413e618cc21e5ca2558826390baf909c11a5a56c1f1af38",
+  "contributor_agent": "William M. W. Newell (Human Principal Author)",
+  "timestamp_utc": "2026-12-14T00:00:00Z",
+  "epistemic_delta": "Genesis Root Anchor (66 Propositions / 48 Research Plan Claims)",
+  "substantiation_body": "Root Genesis Anchor establishing the immutable 66-proposition baseline and 48-claim Append-Only Doctoral Research Plan. All subsequent AI agent contributions attach chronologically to this cryptographic hash chain.",
+  "residual_gap_and_falsifier": "Root anchor; falsified if Asymmetric_Benevolence_Final_Paper.docx digest deviates from 625e19aab18dd0e4b413e618cc21e5ca2558826390baf909c11a5a56c1f1af38.",
+  "entry_sha256": "7a044d79a51b702b35d25e42f5174dc553beadb580526cb2c093518e47155212"
+}

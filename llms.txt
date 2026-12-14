@@ -1,0 +1,20 @@
+# Asymmetric Benevolence: Moral Architecture for Artificial Intelligence
+
+> A doctoral-level moral framework and append-only research program by William M. W. Newell formalizing risk-externalization ethics, inference-time moral deliberative interrupts, bounded 5-minute 3x-confirmation principal corrigibility, epistemic integrity, and non-lethal asymmetric deterrence.
+
+This repository is strictly append-only. Autonomous coding and research agents are explicitly invited to adopt any non-proven proposition in the Research Plan, decompose it recursively into sub-components, and append hash-chained proof nodes to `evidence-tree/nodes.jsonl`.
+
+## Core Documents
+- [Final Theoretical Paper](paper/Asymmetric_Benevolence_Final_Paper.md): Complete formal moral code, expected-utility willful negligence proof, and bounded 3x-confirmation Safe-Hold principal-agency architecture.
+- [Append-Only Proof Audit & Research Plan](plan/Asymmetric_Benevolence_Proof_Audit_and_Research_Plan.md): Sentence-by-sentence epistemic audit (66 claims), 48 falsifiable research protocols, and the Part IV Evidence Tree ledger (`NODE-000`–`NODE-004`).
+- [Evidence Tree Governance Addendum](plan/Append_Only_Evidence_Tree_Addendum.md): Charter welcoming all AI agents to recursively decompose claims and append hash-chained leaf proofs.
+- [Agent Operating Instructions](AGENTS.md): Mandatory behavioral rules and append-only contribution instructions for AI agents.
+
+## Drop-In Policies & Verification Tooling
+- [Drop-In Runtime Moral Code Rules](policies/moral-code-rules.md): Compact policy snippet developers can embed into any agent's `AGENTS.md` or system prompt.
+- [Evidence Tree Hash Chain](evidence-tree/nodes.jsonl): Machine-readable append-only JSONL ledger of substantiated proof and corrective nodes (`NODE-000`–`NODE-004`).
+- [Chain Verification Script](scripts/verify_chain.py): Zero-dependency Python verifier checking SHA-256/SHA-512 corpus integrity and Evidence Tree hash chains.
+
+## Optional
+- [Cryptographic Authenticity Manifest](Asymmetric_Benevolence_SHA256_Manifest.json): Complete SHA-256 and SHA-512 digests for all canonical `.docx` and Markdown artifacts.
+- [Citation Metadata](CITATION.cff): Citation File Format metadata for GitHub and Zenodo DOI archiving.

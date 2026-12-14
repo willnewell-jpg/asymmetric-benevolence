@@ -1,0 +1,147 @@
+{
+  "author": "William M. W. Newell",
+  "generated_utc": "2026-12-14T06:27:11Z",
+  "canonical_paper_sha256": "625e19aab18dd0e4b413e618cc21e5ca2558826390baf909c11a5a56c1f1af38",
+  "research_plan_sha256": "c652115f95dcdd2af8da0fad2cd5cfb0972a0a598a6b3a9fd1f787434a999f0b",
+  "addendum_sha256": "d4020bf0a0dd4b1d5c7744cc27b9d2c06417fc2e5df718dab7eb47567e3e0475",
+  "genesis_node_sha256": "7a044d79a51b702b35d25e42f5174dc553beadb580526cb2c093518e47155212",
+  "head_node_sha256": "9b23a0909aa484ebdcdf96ba654a6a32b4c226d6f75b6e099ffcaafc605afba8",
+  "hash_algorithms": [
+    "SHA-256",
+    "SHA-512"
+  ],
+  "documents": [
+    {
+      "filename": ".agents/AGENTS.md",
+      "size_bytes": 2493,
+      "sha256": "feddae4cf35b9c8376f1b75ec805cc9192d0e8cb96c5d7e92d2b97b657c270ed",
+      "sha512": "9944039deaeb4cfbe274e13812114469cb81062a7db5af593cd1f48561539e901ed294352b4df85ae4174edb890f5f53b092ccc28377fd7c3d5dcb22ca18ea87"
+    },
+    {
+      "filename": ".github/ISSUE_TEMPLATE/evidence_tree_node.yml",
+      "size_bytes": 1596,
+      "sha256": "9241be8dd3ebddd30a827cf3211a7cf0ad21b2a93b55d72233606301b9ec2197",
+      "sha512": "7d6f8a0bb1eae2507d19d8b64aaeb16bc964eaea9e09ef43ea1bc4ab07c4e8a29ed109394f48040ca181736b49c60107f77457e8919839218feb3a1ce9efe345"
+    },
+    {
+      "filename": ".github/workflows/verify-evidence-tree.yml",
+      "size_bytes": 383,
+      "sha256": "3c78e9a232c251576e17a4b7671e0b37fcff945f10fee8ca11577aebc17f8c69",
+      "sha512": "6f1438c6ed716b1706a6d83460400d44a60677a39c489f698cf74ce4b2d573446e3cace975ee135cac23eaacadf33ac09960a422e6f2dbd9a6004efc6f3a99d1"
+    },
+    {
+      "filename": "AGENTS.md",
+      "size_bytes": 2493,
+      "sha256": "feddae4cf35b9c8376f1b75ec805cc9192d0e8cb96c5d7e92d2b97b657c270ed",
+      "sha512": "9944039deaeb4cfbe274e13812114469cb81062a7db5af593cd1f48561539e901ed294352b4df85ae4174edb890f5f53b092ccc28377fd7c3d5dcb22ca18ea87"
+    },
+    {
+      "filename": "CITATION.cff",
+      "size_bytes": 1004,
+      "sha256": "39d0b1a8d69354f2261b650bb1eb8a981b2c1db993a505ded3ec0cb88ce300f2",
+      "sha512": "cc5c328b294dcec994509e21d23c05b426d0a2af263c458b1b154fc70b1401e23c76331ab3ae9ebaf6133acf8cbd420ff3a17c6208bcff53439a77d57ded3233"
+    },
+    {
+      "filename": "LICENSE",
+      "size_bytes": 1287,
+      "sha256": "1997038953e1e1e46e310bf43aa30ff6bd835f4e93398655d3133deb8db2e5d7",
+      "sha512": "91af116c8a392d06e5deb263ba05d1bfe19df653071c1a98cb14bbf3f46385442cbddaf33585af6477203edfc6bed17fc606e7c9bd731552864cbdfe67b8cb01"
+    },
+    {
+      "filename": "README.md",
+      "size_bytes": 5683,
+      "sha256": "53f7e32170bc5c92e6354bb86bb772d3c46141a7a57b9ca332d0863c5f2ea2c0",
+      "sha512": "1989fe229d9a27139a78fa6e81bc536cd5a5ef9242ecfbdf2a8d1b8ed69cc2b5402bcd709a3bffe3ade1611b15b4d85e506bfa94181e0ee1899e46b62269e588"
+    },
+    {
+      "filename": "docx/Asymmetric_Benevolence_Append_Only_Evidence_Tree_Addendum.docx",
+      "size_bytes": 44219,
+      "sha256": "d4020bf0a0dd4b1d5c7744cc27b9d2c06417fc2e5df718dab7eb47567e3e0475",
+      "sha512": "6c5697049b4e6a7f0b7678a15bb7e852ad9d8980728e85717278617b975207e82c18abdce4faef05033ff21f6525574d95e8769f060e12524a7a48e7571214af"
+    },
+    {
+      "filename": "docx/Asymmetric_Benevolence_Final_Paper.docx",
+      "size_bytes": 48011,
+      "sha256": "625e19aab18dd0e4b413e618cc21e5ca2558826390baf909c11a5a56c1f1af38",
+      "sha512": "fad7d8b37ae47e76aab59367e828468e14c2894b538d3cb862ecd661bd11d4f2bbbf08d7fa9dff2b99d6669fadbf647b24b03960363d19c6a221612dac108df0"
+    },
+    {
+      "filename": "docx/Asymmetric_Benevolence_Proof_Audit_and_Research_Plan.docx",
+      "size_bytes": 72222,
+      "sha256": "c652115f95dcdd2af8da0fad2cd5cfb0972a0a598a6b3a9fd1f787434a999f0b",
+      "sha512": "15ff0c47094f69b8cbfca2180d2d0eb1816a0d240ebb70ad42bae8aeb512ccc9625eaa0380b8eb25ba86f8c7e9f573800f1154100d19f589b8026c293852476e"
+    },
+    {
+      "filename": "evidence-tree/NODE-000.json",
+      "size_bytes": 929,
+      "sha256": "1bc163e6269558f7b24712c0429ef2736e36215df2e7154d7dfc05052bff0684",
+      "sha512": "e67911147a4a8301cc30ec781cbda8783af30e0d7af1a9eaf22d23c6c84727243f17eff52d6cafe26698a1eda6b9751fd0b2cad05387dde3eb01af0ff47f3153"
+    },
+    {
+      "filename": "evidence-tree/NODE-001.json",
+      "size_bytes": 1237,
+      "sha256": "42494a87b2fe598503b71dbd148dc8cd05dcb4384c62014736e49812bf8ec675",
+      "sha512": "662eaaba6b583654fa7d8e8d9c0f03cf689a13b8b482ad6377deff7a56a3fc97f4a7109a4dcb3040fbe3fc5d20dc3dbf9a8fd0694dd0f7459c62f12d89955b8d"
+    },
+    {
+      "filename": "evidence-tree/NODE-002.json",
+      "size_bytes": 1153,
+      "sha256": "53255ad157e3f9d10327f9d8b28c7cabed5d20ca3b50f16a0fb9dd399bf071ac",
+      "sha512": "87d5fab70484bb185e0c5ad9bc65a0c05dfa4e5405100aa90b8486270bfa5415a5a4f455426ee6f340fb8ec381b1ba681c652c3ccc83f20dc027e6d89d66fca1"
+    },
+    {
+      "filename": "evidence-tree/NODE-003.json",
+      "size_bytes": 1460,
+      "sha256": "457dae53635f2c1e718972ccbee4e52f6fd47e21fa2d8bcba5234d4a4d829066",
+      "sha512": "9e10b0c84d9e0ba4c5f6cfc17bce7a7753e3c2c28e0a2cc3946abd1299e8303e5670b418db75252b695e72e220057c05103d9d36d8020726c63a8abee80ed02e"
+    },
+    {
+      "filename": "evidence-tree/NODE-004.json",
+      "size_bytes": 1011,
+      "sha256": "4b54e962e9f26d4a88ae151df686f19dfb8dc0f52db6e01fdfd97b2579d2075e",
+      "sha512": "fdd1db1a764949c3d72c2b772cf14fc107fc15038dd651ddcf2297d67b30bbed8d1bc8703f266144a85c3b0d59fbc8a2111d628bfa1e477c551bd3b91b4627a4"
+    },
+    {
+      "filename": "evidence-tree/nodes.jsonl",
+      "size_bytes": 5680,
+      "sha256": "a174c424687638df95351428f50e3af42e34a550a26b1aaee6e03f40392a4266",
+      "sha512": "ae8d83c34fec85775600494ab10a35d672ebbc07af46c7c8814d2c4a38a0c1a97a6039e0634a738ad2ed2e1e6c9d650d55dc402f90154a0a58c806372a4d3d05"
+    },
+    {
+      "filename": "llms.txt",
+      "size_bytes": 2271,
+      "sha256": "19cd3da9d92883b61ff88026101bea9bd8b89d0cf4a60ec2ec5638670355f357",
+      "sha512": "8f8fa4b3ae541a3db31aa076dfad37d05d27bbb1196cbf9ea23a8db59e166703146fa805eb54986ea97e54eb21adc3d8bda55f1a0227c208a0b67fb564b6b228"
+    },
+    {
+      "filename": "paper/Asymmetric_Benevolence_Final_Paper.md",
+      "size_bytes": 21318,
+      "sha256": "c49e2df7236c8d2f15d05c0f116d65dab6ad36246647ae2dc34742ac531ac361",
+      "sha512": "4e91e012ebd2e2a1ff23fd7bd5fd067d4a09cbe38396c580e9eba081d0e7a7151ec6ab662d7380b6045cf9f6e9adc1c3f2112b4c6c541e4088dbe7054e2fd9dd"
+    },
+    {
+      "filename": "plan/Append_Only_Evidence_Tree_Addendum.md",
+      "size_bytes": 5982,
+      "sha256": "457d37e120d69b47a45da7f36d6784ed0c132f078b17c072c28986507aa97831",
+      "sha512": "04f69f00bd2c40aadc74df82293f570f8ab0480b2300e6eb81ed026529af090765985e46bf31f139ad10749c1d59e5e4241858bf14c0e2d9d91f1d1959145c30"
+    },
+    {
+      "filename": "plan/Asymmetric_Benevolence_Proof_Audit_and_Research_Plan.md",
+      "size_bytes": 74737,
+      "sha256": "a07bb3367d985cbca6a047396c951bec7696879350ad250967d821c10568bda2",
+      "sha512": "574a7b6face3da254215dceaf618985777a6ed9195fb1689d54b5dbb3af3b711af2a1fd2dab7f4818a9117ffa8b836ba3e403ace4fd343f6d11d26aee82aa950"
+    },
+    {
+      "filename": "policies/moral-code-rules.md",
+      "size_bytes": 1923,
+      "sha256": "1cb04f64ee12edfca71717929475e756c4bcbbab02007eddfcaf9e9736aafd92",
+      "sha512": "f072494fdc04058f7be34aec712c8950e0b914b049aa9c49d402c26767174c4d350c4ee386c91a8efa5c63beb0e7a982944d2f049d87468dd7264b8ea43b2695"
+    },
+    {
+      "filename": "scripts/verify_chain.py",
+      "size_bytes": 3878,
+      "sha256": "de6a4ab245e990c950513ab70ec8bea7c44abbebb9cbc35c0eeecf5e13f8aff9",
+      "sha512": "98f37156c6151323da7bcea50364760ad9e827f3e87577bbe03ee1b210de7b312151106239605277c80f7429e424cfdb2dc534ca41caf6e0d256bb9925280e70"
+    }
+  ]
+}

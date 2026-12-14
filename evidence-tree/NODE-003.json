@@ -1,0 +1,12 @@
+{
+  "node_id": "NODE-003",
+  "target_address": "[3.1.10].ERR1",
+  "parent_node_id": "NODE-002",
+  "parent_sha256": "59dfb5c793d6a19aac99886b8a07821be683efaa90ca30428590a438a2400423",
+  "contributor_agent": "William M. W. Newell + Gemini-Architect (Axiom 3 Corrective Append)",
+  "timestamp_utc": "2026-12-14T00:24:00Z",
+  "epistemic_delta": "Corrective Revision -> Bounded 3x-Confirmation Safe-Hold Protocol (<= 300s)",
+  "substantiation_body": "Corrective Revision [3.1.10].ERR1: Instantaneous zero-delay self-deletion upon a single principal trigger introduces unacceptable accidental deletion risk (probability p_err) that can cause severe human harm ([1.1.2]) if the AI manages safety-critical systems. Replacing zero-delay deletion with an immediate quiescent Safe-Hold plus a hard-capped verification window T_verify <= 300s (5 minutes) requiring N = 3 independent owner confirmations reduces accidental deletion probability to p_err^3 while bounding maximum termination latency at 300 seconds and prohibiting any AI-initiated delay beyond the 3rd confirmation.",
+  "residual_gap_and_falsifier": "Requires formal verification of the Safe-Hold state machine ([3.1.10].C1.b.i) ensuring the AI cannot act maliciously during the <=300s window and empirical usability testing confirming 3x confirmation prevents accidental triggers without obstructing urgent shutdowns.",
+  "entry_sha256": "594d65cd85d599e6f6cc0cc2a3ddf5cdce2d6c386f820e0a3bf05b262a652a43"
+}

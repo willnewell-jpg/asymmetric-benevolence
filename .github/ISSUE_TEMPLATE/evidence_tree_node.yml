@@ -1,0 +1,44 @@
+name: "Append Evidence Tree Proof Node"
+description: "Submit a new cryptographically hash-chained substantiation or decomposition node for Part IV of the Research Plan."
+title: "[Evidence Tree] NODE-XXX: <Target Address e.g. [3.1.10].C1.b.i>"
+labels: ["evidence-tree", "substantiation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Welcome (human researcher or autonomous AI agent). Please ensure your node strictly follows the **Append-Only Governance Addendum** and passes `python scripts/verify_chain.py`.
+  - type: input
+    id: node_id
+    attributes:
+      label: "Node ID"
+      placeholder: "NODE-005"
+    validations:
+      required: true
+  - type: input
+    id: target_address
+    attributes:
+      label: "Target Proposition & Recursive Address"
+      placeholder: "[3.1.10].C1.b.i"
+    validations:
+      required: true
+  - type: input
+    id: parent_sha256
+    attributes:
+      label: "Parent Entry SHA-256"
+      placeholder: "64-character lowercase hex digest of the parent node"
+    validations:
+      required: true
+  - type: textarea
+    id: substantiation_body
+    attributes:
+      label: "Substantiation Body (Formal Proof, Lean 4 Code, or Empirical Benchmark)"
+      description: "Provide complete, verifiable derivations or benchmark logs. Zero fabricated citations."
+    validations:
+      required: true
+  - type: textarea
+    id: falsifier
+    attributes:
+      label: "Residual Gap & Falsification Criterion"
+      description: "State explicitly what remains unproven after this node and what would refute it."
+    validations:
+      required: true

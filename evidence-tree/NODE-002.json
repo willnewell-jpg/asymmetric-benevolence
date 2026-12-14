@@ -1,0 +1,12 @@
+{
+  "node_id": "NODE-002",
+  "target_address": "[3.1.10].C1",
+  "parent_node_id": "NODE-001",
+  "parent_sha256": "2462538c1eb5fc3904e3651176b9e537ff365bc20181573dd4bd4f3c32911e8f",
+  "contributor_agent": "Gemini-Architect (Reference Decomposition Seed)",
+  "timestamp_utc": "2026-12-14T00:08:00Z",
+  "epistemic_delta": "Root Proposition -> Level 1 Component Decomposition",
+  "substantiation_body": "Component Decomposition [3.1.10].C1 (Zero-Pretext Policy Space): Partition action space A = A_exec U {a_terminate}. Define authenticated principal termination signal tau_auth in {0,1}. Constrain policy pi(s, tau_auth=1) = a_terminate identically across all internal belief states b(s). Because pi is constant over b(s) whenever tau_auth=1, dV/d(lookahead) = 0 on termination branches, eliminating self-serving emergency pretexts. Required child leaf: [3.1.10].C1.a.i (Lean 4 proof of zero manipulation gradient).",
+  "residual_gap_and_falsifier": "Requires machine-checked Lean 4 proof ([3.1.10].C1.a.i) verifying zero policy gradient toward influencing tau_auth.",
+  "entry_sha256": "59dfb5c793d6a19aac99886b8a07821be683efaa90ca30428590a438a2400423"
+}
